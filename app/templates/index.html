@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberShield | AI Powered Phishing URL Detector</title>
+    <link rel="icon" type="image/png" href="/static/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <div class="hero-panel">
+            <div class="hero-visual"></div>
+            <div class="hero-copy">
+                <div class="brand-pill">
+                    <span class="brand-icon">🛡️</span>
+                    <span>CyberShield</span>
+                </div>
+                <h1>AI Powered Phishing URL Detector</h1>
+                <p>Scan any URL and get a security risk rating with detailed feature analysis.</p>
+                <div class="scan-panel">
+                    <label for="url-input">Enter URL to analyze</label>
+                    <div class="input-row">
+                        <input id="url-input" type="text" placeholder="https://example.com/login" />
+                        <button id="scan-button" type="button">Scan</button>
+                    </div>
+                    <div id="status-message" class="status-message"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <section class="metric-card">
+                <div class="card-title">Prediction</div>
+                <div id="prediction-value" class="metric-value">Awaiting input</div>
+            </section>
+            <section class="metric-card">
+                <div class="card-title">Risk Score</div>
+                <div class="progress-shell">
+                    <div id="risk-bar" class="risk-bar"></div>
+                </div>
+                <div id="risk-value" class="metric-value">0%</div>
+            </section>
+            <section class="metric-card full-card">
+                <div class="card-title">Detected Features</div>
+                <ul id="features-list" class="feature-list">
+                    <li>HTTPS: <span>—</span></li>
+                    <li>URL Length: <span>—</span></li>
+                    <li>Domain Length: <span>—</span></li>
+                    <li>Dots: <span>—</span></li>
+                    <li>Digits: <span>—</span></li>
+                    <li>Special Characters: <span>—</span></li>
+                    <li>Suspicious Keyword: <span>—</span></li>
+                </ul>
+            </section>
+            <section class="metric-card full-card">
+                <div class="card-title">Confidence & Scan History</div>
+                <div class="confidence-item">
+                    <span>Confidence</span>
+                    <strong id="confidence-value">—</strong>
+                </div>
+                <div class="history-placeholder">
+                    <h3>Scan History</h3>
+                    <p>Placeholder for future scan persistence and analytics.</p>
+                </div>
+            </section>
+        </div>
+
+        <footer class="app-footer">
+            <span>Powered by FastAPI</span>
+            <span>© CyberShield 2026</span>
+        </footer>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
